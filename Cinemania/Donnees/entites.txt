@@ -1,0 +1,29 @@
+CElementNomme : CObjet
+* nom (CChaine / unicité)
+
+CFestival : CElementNomme
+* liste de films (CTableau <- CFilm)
+
+CFilm : CElementNomme
+* realisateur (CRealisateur*)
+* genre (CGenre*)
+* liste d'acteurs (CTableau <- CActeur)
+* liste des récompenses (CTableau <- CRecompense)
+
+CRecompense : CElementNomme
+* cible (enumération proposant : Film / Realisateur / Acteur)
+
+CRecompenseActeur : CRecompense (ici, la caractéristique nom n'est plus unique, car éventuellement deux acteurs d'un même festival peuvent se voir attribuer la même récompense dans le même festival)
+* acteur (CActeur*)
+
+CActeur : CElementNomme
+
+CGenre : CElementNomme
+
+CRealisateur : CElementNomme
+
+CCinemania
+* liste des festivals (CTableau <- CFestival)
+* liste des genres (CTableau <- CGenre)
+* liste des réalisateurs (CTableau <- CRealisateur)
+* liste des acteurs (CTableau <- CActeur)

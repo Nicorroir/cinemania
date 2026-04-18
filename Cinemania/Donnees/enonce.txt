@@ -1,0 +1,38 @@
+
+Voici les différentes lignes possibles du fichier de données :
+FE	\t	<Nom et année du festival>		\n
+FI	\t	<Titre du film>				\n
+GE	\t	<Genre du film>				\n
+RE	\t	<Nom du réalisateur>			\n
+AC	\t	<Nom de l'acteur/actrice>		\n
+RF	\t	<Récompense pour le film>		\n
+RR	\t	<Récompense pour le réalisateur>	\n
+RA	\t	<Récompense pour un acteur/actrice>	\t <Nom de l'acteur/actrice>\n
+
+Le fichier est organisé selon la hiérarchie suivante :
+FE
+	FI
+		GE
+		RE
+		AC
+		RF
+		RR
+		RA
+
+Ce qui signifie que l'on a par festival une série de films (plusieurs par festival).
+Que, par film, on a :
+- un et un seul réalisateur
+- un et un seul genre
+- une série d'acteurs et actrices
+- une série de récompenses pour le film, le réalisateur ou l'un ou l'autre des acteurs et actrices
+  (un film peut ne pas avoir de récompenses du tout)
+
+Le but de l'application est de permettre à l'utilisateur d'obtenir :
+* un tableau récapitulatif par réalisateur (ayant au moins reçu une récompense RF, RR ou RA) reprenant :
+  - en ligne les différents types de récompenses (c'est à dire les noms des récompenses)
+  - en colonne les différents genres de films
+  - en cellule le nombre de fois que cette récompense lui a été remise pour un film de ce genre
+* un tableau récapitulatif reprenant :
+  - en ligne les différents types de récompenses RA (c'est à dire les noms des récompenses)
+  - en colonne les acteurs ayant au moins reçu une récompense (RA)
+  - en cellule le nombre de fois que cette récompense lui a été remise pour sa participation dans un film

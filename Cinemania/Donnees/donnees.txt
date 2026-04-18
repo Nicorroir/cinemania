@@ -1,0 +1,41 @@
+FE	Cannes "Les 60 ans"
+FI	El Matador
+GE	Aventure
+RE	Miguël Alvarez
+AC	Jamel Debouse
+AC	Jean-Paul Belmondo
+AC	Sophie Marceau
+RF	Meilleur scénario
+RR	Meilleur réalisateur
+RA	Meilleur acteur	Jamel Debouse
+FI	La Jeune Et Le Vieux
+GE	Drame
+RE	Catherine Dumont
+AC	Alain Delon
+AC	Charlotte Gainsbourg
+RF	Meilleure qualité photographique
+RA	Meilleur actrice	Charlotte Gainsbourg
+FI	Le Cousin
+GE	Drame
+RE	Claude Lelouche
+AC	Charlotte Gainsbourg
+AC	Jamel Debouse
+AC	Smaïn
+RF	Plus grande originalité
+FE	Cannes 2006
+FI	De Retour à Rhodes
+GE	Aventure
+RE	Jacques Mersibeau
+AC	Jacques Dutronc
+AC	Smaïn
+RF	Meilleur scénario
+RF	Meilleure qualité photographique
+RA	Meilleur acteur	Jacques Dutronc
+FI	La Porte du Temps
+GE	Science Fiction
+RE	Jacques Mersibeau
+AC	Arielle Dombale
+AC	Jacques Dutronc
+RF	Plus grande originalité
+RR	Meilleur réalisateur
+RA	Meilleur actrice	Arielle Dombale
